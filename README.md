@@ -2,9 +2,9 @@
 
 **From plane to solid geometry · A 24-hour course for students preparing for mathematical olympiads**
 
-I designed this course around problems that students can approach with a ruler, a physical model or a short program. In one lesson they predict the image formed by a square aperture. In another they find the volume-to-area ratio of a 120-sided die without calculating its volume.
+Why does a square aperture project a round image of the Sun? Can you find the volume-to-area ratio of a 120-sided die without calculating its volume?
 
-I prepared the full course in Italian for twelve two-hour sessions. I have yet to teach the first edition.
+I designed twelve two-hour sessions in Italian around problems in synthetic geometry, optics and mechanics. Each session combines a demonstration, a geometric proof and a team problem. The course is ready for its first classroom trial.
 
 **English** · [Syllabus](SYLLABUS.md) · [Worked examples and instructor notes](LESSONS.md)
 
@@ -75,7 +75,7 @@ I developed the course from my own work on synthetic geometry. I used Claude Cod
 
 **Michelangelo Dondi** · PhD candidate in experimental AMO physics at the University of Bologna in the group of Professors Francesco Minardi and Marco Prevedelli. Incoming research fellow in Professor Nicola Poli’s group at the University of Florence.
 
-I study how light can be used to control, cool and probe atoms. My experiments and numerical models examine how spatial variations in light intensity affect atomic manipulation and precision spectroscopy.
+I study how spatial variations in light intensity affect laser cooling, atomic motion and precision spectroscopy.
 
 Francesco Minardi coordinated the [CRYST³ consortium](https://www.unibo.it/en/research/projects-and-initiatives/research-projects-horizon-2020/586/687/8544), which co-funded my PhD. My fellowship in Florence will be funded from [TICTOCGRAV](https://cordis.europa.eu/project/id/772126), an ERC Consolidator Grant led by Nicola Poli as principal investigator.
 
